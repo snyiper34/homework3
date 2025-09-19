@@ -1,17 +1,17 @@
 public class Main {
     public static void main(String[] args) {
-        int x = 7;
-        byte c = 127;
-        short v = 32766;
-        long b = 10000;
-        float n = 3.4f;
-        double m = 1.7;
-        System.out.println(x);
-        System.out.println(c);
-        System.out.println(v);
-        System.out.println(b);
-        System.out.println(n);
-        System.out.println(m);
+        int chislo = 7;
+        byte chislo1 = 127;
+        short chislo2 = 32766;
+        long chislo3 = 10000L;
+        float chislo4 = 3.4f;
+        double chislo5 = 1.7;
+        System.out.println(chislo);
+        System.out.println(chislo1);
+        System.out.println(chislo2);
+        System.out.println(chislo3);
+        System.out.println(chislo4);
+        System.out.println(chislo5);
 
         float number = 27.12f;
         long number2 = 987678965549l;
@@ -28,36 +28,36 @@ public class Main {
         System.out.println(number6);
         System.out.println(number7);
 
-        int lp = 23;
-        int an = 27;
-        int ea = 30;
+        int ludmilaPavlovna = 23;
+        int annaSergeevna = 27;
+        int ekaterinaAndereevna = 30;
         int list = 480;
-        int list1 = lp + an + ea / list;
+        int list1 = list / (ludmilaPavlovna + annaSergeevna + ekaterinaAndereevna);
         System.out.println("На каждого ученика рассчитано " + list1 + " листов бумаги");
 
         int workBootle = 16;
         int time = 2;
         int time1 = 20;
         int minute = 60;
-        int data = 24;
-        int data1 = 3;
+        int day = 24;
+        int days = 3;
         int mother = 30;
-        int dat = data * data1;
-        int min = time1 / time;
-        int day1 = (minute * data) / time;
-        int dat3 = (dat * minute) / time;
-        int mother1 = data * mother;
-        int moth = (mother1 * minute) / time;
+        int days3 = day * days;
+        int mother1 = day * mother;
+        int workwData = time1 / time * workBootle;
+        int workData1 = (minute * day) / time * workBootle;
+        int workData2 = (days3 * minute) / time * workBootle;
+        int workData4 = (mother1 * minute) / time * workBootle;
 
         String time20Minutes = "20 минут";
         String timeDay = "сутки";
         String time3Days = "3 дня";
         String timeMonth = "1 месяц";
 
-        System.out.println("За "+ time20Minutes + " машина произвела " + min + " штук бутылок");
-        System.out.println("За "+ timeDay + " машина произвела " + day1 + " штук бутылок");
-        System.out.println("За " + time3Days + " машина произвела " + dat3 + " штук бутылок");
-        System.out.println("За "+ timeMonth + " машина произвела " + moth + " штук бутылок");
+        System.out.println("За " + time20Minutes + " машина произвела " + workwData + " штук бутылок");
+        System.out.println("За " + timeDay + " машина произвела " + workData1 + " штук бутылок");
+        System.out.println("За " + time3Days + " машина произвела " + workData2 + " штук бутылок");
+        System.out.println("За " + timeMonth + " машина произвела " + workData4 + " штук бутылок");
 
         int jar = 120;
         int whitePain = 2;
@@ -67,7 +67,7 @@ public class Main {
         int white = clas * whitePain;
         int brown = clas * brownPaint;
 
-        System.out.println("В школе, где " + clas + " классов, нужно " + white + " банок белой краски и " + brown + " банок коричневой краски" );
+        System.out.println("В школе, где " + clas + " классов, нужно " + white + " банок белой краски и " + brown + " банок коричневой краски");
 
         int banan = 80;
         int milk = 105;
@@ -115,14 +115,6 @@ public class Main {
         System.out.println("Маша теперь получает " + masha1 + " рублей. Годовой доход вырос на " + raznica + " рублей");
         System.out.println("Маша теперь получает " + denis1 + " рублей. Годовой доход вырос на " + raznica1 + " рублей");
         System.out.println("Маша теперь получает " + kristina1 + " рублей. Годовой доход вырос на " + raznica2 + " рублей");
-
-
-
-
-
-
-
-
 
 
     }
